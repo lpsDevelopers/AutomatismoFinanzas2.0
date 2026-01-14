@@ -1,0 +1,6 @@
+C:\Users\maria.deposa\OneDrive - LICENCIAS PROYECTOS Y SEG SALU\Escritorio\ExcelFinanzas\ExcelFinanzas\ExcelFinanzas\obj\Debug\ExcelFinanzas.csproj.AssemblyReference.cache
+C:\Users\maria.deposa\OneDrive - LICENCIAS PROYECTOS Y SEG SALU\Escritorio\ExcelFinanzas\ExcelFinanzas\ExcelFinanzas\obj\Debug\ExcelFinanzas.Properties.Resources.resources
+C:\Users\maria.deposa\OneDrive - LICENCIAS PROYECTOS Y SEG SALU\Escritorio\ExcelFinanzas\ExcelFinanzas\ExcelFinanzas\obj\Debug\ExcelFinanzas.csproj.GenerateResource.cache
+C:\Users\maria.deposa\OneDrive - LICENCIAS PROYECTOS Y SEG SALU\Escritorio\ExcelFinanzas\ExcelFinanzas\ExcelFinanzas\obj\Debug\ExcelFinanzas.csproj.CoreCompileInputs.cache
+C:\Users\maria.deposa\OneDrive - LICENCIAS PROYECTOS Y SEG SALU\Escritorio\ExcelFinanzas\ExcelFinanzas\ExcelFinanzas\obj\Debug\ExcelFinanzas.exe
+C:\Users\maria.deposa\OneDrive - LICENCIAS PROYECTOS Y SEG SALU\Escritorio\ExcelFinanzas\ExcelFinanzas\ExcelFinanzas\obj\Debug\ExcelFinanzas.pdb
